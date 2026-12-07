@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price,unit_cost
+P001,Headphones,Electronics,950,540.59
+P002,Keyboard,Electronics,6250,3929.16
+P003,Mouse,Electronics,5700,4362.86
+P004,Power Bank,Electronics,5850,3154.43
+P005,Speaker,Electronics,4000,2650.64
+P006,Monitor,Electronics,2850,2031.61
+P007,Mixer,Home,3700,2705.23
+P008,Cookware,Home,5150,3646.8
+P009,Bedsheet,Home,5000,3548.26
+P010,Lamp,Home,3000,1633.14
+P011,Bottle,Home,4100,2029.6
+P012,Storage Box,Home,2000,1446.39
+P013,T-Shirt,Fashion,3050,1444.36
+P014,Jeans,Fashion,5900,4026.19
+P015,Shoes,Fashion,4500,2553.36
+P016,Jacket,Fashion,2700,1479.52
+P017,Bag,Fashion,6450,5028.82
+P018,Shirt,Fashion,2450,1763.0
+P019,Notebook,Office,4950,3114.6
+P020,Pen Set,Office,650,451.21
+P021,Desk Chair,Office,750,482.11
+P022,Desk Mat,Office,2050,1146.27
+P023,Calculator,Office,1100,815.88
+P024,File Set,Office,4700,3252.82
